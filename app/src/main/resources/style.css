@@ -1,0 +1,35 @@
+@font-face {
+    font-family: "Gideon Roman";
+    src: url("GideonRoman-Regular.ttf");
+}
+@font-face {
+    font-family: "Bona Nova";
+    src: url("BonaNova-Regular.ttf");
+}
+@font-face {
+    font-family: "KohSante";
+    src: url("KohSantepheap-Regular.ttf");
+}
+@font-face {
+    font-family: "Jost";
+    src: url("Jost-Regular.ttf");
+}
+.button{
+    -fx-background-color:#1C1D20;
+    -fx-background-radius : 15px;
+    -fx-font-size: 16pt;
+    -fx-font-family: "Jost";
+    -fx-text-fill: white;
+
+}
+.button:hover{
+    -fx-background-color:#4e4f51;
+    -fx-background-radius : 15px;
+    -fx-font-size: 16pt;
+    -fx-font-family: "Jost";
+    -fx-text-fill: white;
+
+}
+
+
+
